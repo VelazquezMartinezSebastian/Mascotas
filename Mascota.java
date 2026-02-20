@@ -7,11 +7,7 @@ public class Mascota {
     String nombre = "Generico";
     static String tipo = "Animal";
     public void mostrarInfo(){
-        System.out.println("Raza"+ raza);
-        System.out.println("Color"+  color) ;
-        System.out.println("Nombre" + nombre );
-        System.out.println("edad " + edad )  ;
-        System.out.println("Tipo" + tipo );
+
     }
     
 }
